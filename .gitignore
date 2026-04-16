@@ -1,0 +1,8 @@
+node_modules/
+app/dist/
+app/coverage/
+app/playwright-report/
+app/test-results/
+*.local
+.DS_Store
+scripts/seed-test.sh
