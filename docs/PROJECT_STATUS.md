@@ -3,9 +3,9 @@
 **Last updated:** 2026-04-16
 **Project:** sample-ai-squad — Todo SPA
 
-## Current State: IMPLEMENTATION COMPLETE, UNCOMMITTED
+## Current State: SHIPPED
 
-All 6 stories implemented and tested. No commits yet.
+All 6 stories implemented, tested, committed, and pushed. GitHub issues created and closed. Project board up to date.
 
 ## Stories
 
@@ -28,10 +28,17 @@ All 6 stories implemented and tested. No commits yet.
 
 ## Pending Actions
 
-1. **First commit + push** — nothing is in git history yet
-2. **GitHub branch protection** — run `scripts/bootstrap-branch-protection.sh` after first push
-3. **Review untracked files** — `docs/specs/todo-app/PROBLEM.md`, `SPEC.md` (spec-kit artifacts)
-4. **CI behave support** — if cucumber is to run in CI, add Python/playwright install to `ci.yml`
+1. **GitHub branch protection** — run `scripts/bootstrap-branch-protection.sh` (main has no protection rules)
+2. **Review untracked files** — `docs/specs/todo-app/PROBLEM.md`, `SPEC.md` (spec-kit artifacts, not committed)
+3. **CI behave support** — add Python + `playwright install chromium` to `ci.yml` if BDD should run in CI
+4. **Verify GitHub Pages** — first deployment fires on next push; confirm `https://kinncj.github.io/sample-ai-squad/` is live
+
+## Recent Changes
+
+| Date | What |
+|------|------|
+| 2026-04-16 | Pushed to GitHub; created README.md; created 6 GitHub issues; synced all to project board #23 (Done swimlane) |
+| 2026-04-16 | Full 8-phase pipeline run; all 30 unit + 16 e2e + 12 BDD tests passing; initial commit
 
 ## Spec Artifacts
 
